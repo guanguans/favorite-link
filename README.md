@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### November 29, 2026
+- [lwxyfer/justsvg: MIT 开源的原生 SVG 图表编辑器，用于架构图、流程图和信息图。可从示例或已有 SVG 起步，在浏览器里改文字、移动节点并导出可继续编辑的 SVG；在线编辑无需注册，另附可选的 AI 绘图 Skill。](https://github.com/lwxyfer/justsvg)
+
 ### November 24, 2026
 - [sunerpy/pt-tools: MIT 开源的 PT 站点自动化工具，一个 Docker 容器（或 Linux、Windows 二进制）完成 RSS 下载、刷流、IYUU 辅种、每日签到、封号前提醒和各站数据统计，统一管理多台 qBittorrent 和 Transmission；订阅电影、按播出时间追剧，下载完硬链接进媒体库并写 NFO 和海报；内置可接任意 OpenAI 兼容模型的 AI 助手（改动先确认再执行）和 MCP 接口；Android App 扫码配对，端到端加密。](https://github.com/sunerpy/pt-tools)
 ### November 5, 2026
