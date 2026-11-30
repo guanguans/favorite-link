@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### November 30, 2026
+- [jiusi1-cpu/QingLu: 轻录，MIT 开源的离线安卓录屏工具。1.1 签名 APK 约 271 KiB，无联网权限，支持 Android 7.0 起的手机和平板。用原生硬件编码与独立线程写入 MP4，悬浮计时胶囊每秒更新，适合录制游戏素材。](https://github.com/jiusi1-cpu/QingLu)
+
 ### November 29, 2026
 - [lwxyfer/justsvg: MIT 开源的原生 SVG 图表编辑器，用于架构图、流程图和信息图。可从示例或已有 SVG 起步，在浏览器里改文字、移动节点并导出可继续编辑的 SVG；在线编辑无需注册，另附可选的 AI 绘图 Skill。](https://github.com/lwxyfer/justsvg)
 
