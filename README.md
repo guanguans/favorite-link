@@ -12,6 +12,7 @@
 
 ### November 30, 2026
 - [jiusi1-cpu/QingLu: 轻录，MIT 开源的离线安卓录屏工具。1.1 签名 APK 约 271 KiB，无联网权限，支持 Android 7.0 起的手机和平板。用原生硬件编码与独立线程写入 MP4，悬浮计时胶囊每秒更新，适合录制游戏素材。](https://github.com/jiusi1-cpu/QingLu)
+- [hanzili/cbp-1313-section301-duty-drawback-cli: MIT 开源、零依赖的 Node.js 命令行工具，用于美国海关 CBP TFTEA 19 U.S.C. §1313 退税与 301 条款关税 99% 退税 FIFO 匹配核算；支持 Lesser-Of 上限规则、USMCA 限制检查、5 年法定时效校验与 0 差额退款分录输出，完全本地离线运行。](https://github.com/hanzili/cbp-1313-section301-duty-drawback-cli)
 
 ### November 29, 2026
 - [lwxyfer/justsvg: MIT 开源的原生 SVG 图表编辑器，用于架构图、流程图和信息图。可从示例或已有 SVG 起步，在浏览器里改文字、移动节点并导出可继续编辑的 SVG；在线编辑无需注册，另附可选的 AI 绘图 Skill。](https://github.com/lwxyfer/justsvg)
