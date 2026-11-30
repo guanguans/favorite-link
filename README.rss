@@ -3,12 +3,24 @@
   <channel>
     <title>❤️ 每天收集喜欢的开源项目</title>
     <description>❤️ 每天收集喜欢的开源项目</description>
-    <pubDate>Sat, 28 Nov 2026 16:00:00 +0000</pubDate>
+    <pubDate>Sun, 29 Nov 2026 16:00:00 +0000</pubDate>
     <generator>Laminas_Feed_Writer 2 (https://getlaminas.org)</generator>
     <link>https://github.com/guanguans/favorite-link</link>
     <author>ityaozm@gmail.com (guanguans)</author>
     <dc:creator>guanguans</dc:creator>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss"/>
+    <item>
+      <title>jiusi1-cpu/QingLu: 轻录，MIT 开源的离线安卓录屏工具。1.1 签名 APK 约 271 KiB，无联网权限，支持 Android 7.0 起的手机和平板。用原生硬件编码与独立线程写入 MP4，悬浮计时胶囊每秒更新，适合录制游戏素材。</title>
+      <pubDate>Sun, 29 Nov 2026 16:00:00 +0000</pubDate>
+      <link>https://github.com/jiusi1-cpu/QingLu</link>
+      <guid>https://github.com/jiusi1-cpu/QingLu</guid>
+      <content:encoded><![CDATA[<a href="https://github.com/jiusi1-cpu/QingLu" target="_blank">jiusi1-cpu/QingLu: 轻录，MIT 开源的离线安卓录屏工具。1.1 签名 APK 约 271 KiB，无联网权限，支持 Android 7.0 起的手机和平板。用原生硬件编码与独立线程写入 MP4，悬浮计时胶囊每秒更新，适合录制游戏素材。</a>
+<h3>相关链接</h3>
+<ul>
+    <li><a href="https://github.com/jiusi1-cpu/QingLu" target="_blank">https://github.com/jiusi1-cpu/QingLu</a></li>
+    <li><a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>lwxyfer/justsvg: MIT 开源的原生 SVG 图表编辑器，用于架构图、流程图和信息图。可从示例或已有 SVG 起步，在浏览器里改文字、移动节点并导出可继续编辑的 SVG；在线编辑无需注册，另附可选的 AI 绘图 Skill。</title>
       <pubDate>Sat, 28 Nov 2026 16:00:00 +0000</pubDate>
