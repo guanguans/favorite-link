@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### December 3, 2026
+- [madebyzan/knovum: MIT 开源的以本地数据为核心的 AI 知识工作空间桌面应用，把笔记、网页、文档、视频和录音收进同一个视觉空间，基于自己的资料提问，回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效；检索、转写、OCR 下载模型后在本机运行，生成可接云端模型或本地 Ollama，支持 macOS 14+ 和 Windows 10+（x64），无需注册账号，暂不支持 Linux。](https://github.com/madebyzan/knovum)
+
 ### November 30, 2026
 - [jiusi1-cpu/QingLu: 轻录，MIT 开源的离线安卓录屏工具。1.1 签名 APK 约 271 KiB，无联网权限，支持 Android 7.0 起的手机和平板。用原生硬件编码与独立线程写入 MP4，悬浮计时胶囊每秒更新，适合录制游戏素材。](https://github.com/jiusi1-cpu/QingLu)
 - [hanzili/cbp-1313-section301-duty-drawback-cli: MIT 开源、零依赖的 Node.js 命令行工具，用于美国海关 CBP TFTEA 19 U.S.C. §1313 退税与 301 条款关税 99% 退税 FIFO 匹配核算；支持 Lesser-Of 上限规则、USMCA 限制检查、5 年法定时效校验与 0 差额退款分录输出，完全本地离线运行。](https://github.com/hanzili/cbp-1313-section301-duty-drawback-cli)
