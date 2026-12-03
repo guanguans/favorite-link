@@ -10,11 +10,11 @@
     <dc:creator>guanguans</dc:creator>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss"/>
     <item>
-      <title>madebyzan/knovum: MIT 开源的以本地数据为核心的 AI 知识工作空间桌面应用，把笔记、网页、文档、视频和录音收进同一个视觉空间，基于自己的资料提问，回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效；检索、转写、OCR 下载模型后在本机运行，生成可接云端模型或本地 Ollama，支持 macOS 14+ 和 Windows 10+（x64），无需注册账号，暂不支持 Linux。</title>
+      <title>madebyzan/knovum: MIT 开源的以本地数据为核心的 AI 知识工作空间桌面应用，把笔记、网页、文档、视频和录音收进同一个视觉空间，基于自己的资料提问，回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效，检索、转写、OCR 下载模型后在本机运行，生成可接云端模型或本地 Ollama，支持 macOS 14+ 和 Windows 10+（x64），无需注册账号，暂不支持 Linux。</title>
       <pubDate>Wed, 02 Dec 2026 16:00:00 +0000</pubDate>
       <link>https://github.com/madebyzan/knovum</link>
       <guid>https://github.com/madebyzan/knovum</guid>
-      <content:encoded><![CDATA[<a href="https://github.com/madebyzan/knovum" target="_blank">madebyzan/knovum: MIT 开源的以本地数据为核心的 AI 知识工作空间桌面应用，把笔记、网页、文档、视频和录音收进同一个视觉空间，基于自己的资料提问，回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效；检索、转写、OCR 下载模型后在本机运行，生成可接云端模型或本地 Ollama，支持 macOS 14+ 和 Windows 10+（x64），无需注册账号，暂不支持 Linux。</a>
+      <content:encoded><![CDATA[<a href="https://github.com/madebyzan/knovum" target="_blank">madebyzan/knovum: MIT 开源的以本地数据为核心的 AI 知识工作空间桌面应用，把笔记、网页、文档、视频和录音收进同一个视觉空间，基于自己的资料提问，回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效，检索、转写、OCR 下载模型后在本机运行，生成可接云端模型或本地 Ollama，支持 macOS 14+ 和 Windows 10+（x64），无需注册账号，暂不支持 Linux。</a>
 <h3>相关链接</h3>
 <ul>
     <li><a href="https://github.com/madebyzan/knovum" target="_blank">https://github.com/madebyzan/knovum</a></li>

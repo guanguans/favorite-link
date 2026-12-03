@@ -13,14 +13,14 @@
     <uri>https://github.com/guanguans</uri>
   </author>
   <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
-    <title type="html"><![CDATA[madebyzan/knovum: MIT 开源的以本地数据为核心的 AI 知识工作空间桌面应用，把笔记、网页、文档、视频和录音收进同一个视觉空间，基于自己的资料提问，回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效；检索、转写、OCR 下载模型后在本机运行，生成可接云端模型或本地 Ollama，支持 macOS 14+ 和 Windows 10+（x64），无需注册账号，暂不支持 Linux。]]></title>
+    <title type="html"><![CDATA[madebyzan/knovum: MIT 开源的以本地数据为核心的 AI 知识工作空间桌面应用，把笔记、网页、文档、视频和录音收进同一个视觉空间，基于自己的资料提问，回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效，检索、转写、OCR 下载模型后在本机运行，生成可接云端模型或本地 Ollama，支持 macOS 14+ 和 Windows 10+（x64），无需注册账号，暂不支持 Linux。]]></title>
     <published>2026-12-02T16:00:00+00:00</published>
     <updated>2026-12-02T16:00:00+00:00</updated>
     <link rel="alternate" type="text/html" href="https://github.com/madebyzan/knovum"/>
     <id>https://github.com/madebyzan/knovum</id>
     <content xmlns:xhtml="http://www.w3.org/1999/xhtml" type="xhtml">
       <xhtml:div xmlns:xhtml="http://www.w3.org/1999/xhtml"><xhtml:a href="https://github.com/madebyzan/knovum" target="_blank">madebyzan/knovum: MIT 开源的以本地数据为核心的 AI
-知识工作空间桌面应用，把笔记、网页、文档、视频和录音收进同一个视觉空间，基于自己的资料提问，回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效；检索、转写、OCR
+知识工作空间桌面应用，把笔记、网页、文档、视频和录音收进同一个视觉空间，基于自己的资料提问，回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效，检索、转写、OCR
 下载模型后在本机运行，生成可接云端模型或本地 Ollama，支持 macOS 14+ 和 Windows
 10+（x64），无需注册账号，暂不支持 Linux。</xhtml:a>
 <xhtml:h3>相关链接</xhtml:h3>
