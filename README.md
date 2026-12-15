@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### December 15, 2026
+- [healthvietnam/healthvietnam.com: CC BY 4.0 开源的多语言循证医学健康知识库与临床计算工具集，覆盖 8 个站点语言（含简体中文 `/zh` 与英文 `/en`）及 7 个全球语种入口，提供 28 个临床专科与 961 个 A–Z 主题索引、41 个浏览器本地隐私计算器（含 WHO 亚太标准 BMI/TDEE、CKD-EPI 2021 eGFR、FIB-4、HbA1c 等）、5 个可安装的 Agent Skills（`SKILL.md`）以及零鉴权 Remote MCP 服务（`https://healthvietnam.com/mcp`）。](https://github.com/healthvietnam/healthvietnam.com)
+
 ### December 3, 2026
 - [madebyzan/knovum: MIT 开源的以本地数据为核心的 AI 知识工作空间桌面应用，把笔记、网页、文档、视频和录音收进同一个视觉空间，基于自己的资料提问，回答注明来自第几页、哪一段或哪个时间点，资料改动后引用会标为失效，检索、转写、OCR 下载模型后在本机运行，生成可接云端模型或本地 Ollama，支持 macOS 14+ 和 Windows 10+（x64），无需注册账号，暂不支持 Linux。](https://github.com/madebyzan/knovum)
 
