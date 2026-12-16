@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### December 16, 2026
+- [Pocketaigc/ai-crawler-robots-audit: MIT 开源零依赖 Python 3 CLI 审计工具，一键检测站点 robots.txt、llms.txt 与 sitemap.xml 对 GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等 10+ AI 爬虫的放行策略，并配套免登录浏览器版（maxgrowth.ai/en/research/ai-crawler-checker.html），支持 JSON 输出与 CI 集成。](https://github.com/Pocketaigc/ai-crawler-robots-audit)
+
 ### December 15, 2026
 - [healthvietnam/healthvietnam.com: CC BY 4.0 开源的多语言循证医学健康知识库与临床计算工具集，覆盖 8 个站点语言（含简体中文 `/zh` 与英文 `/en`）及 7 个全球语种入口，提供 28 个临床专科与 961 个 A–Z 主题索引、41 个浏览器本地隐私计算器（含 WHO 亚太标准 BMI/TDEE、CKD-EPI 2021 eGFR、FIB-4、HbA1c 等）、5 个可安装的 Agent Skills（`SKILL.md`）以及零鉴权 Remote MCP 服务（`https://healthvietnam.com/mcp`）。](https://github.com/healthvietnam/healthvietnam.com)
 
