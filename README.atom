@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title type="text">❤️ 每天收集喜欢的开源项目</title>
   <subtitle type="text">❤️ 每天收集喜欢的开源项目</subtitle>
-  <updated>2026-12-14T16:00:00+00:00</updated>
+  <updated>2026-12-15T16:00:00+00:00</updated>
   <generator uri="https://getlaminas.org" version="2">Laminas_Feed_Writer</generator>
   <link rel="alternate" type="text/html" href="https://github.com/guanguans/favorite-link"/>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom"/>
@@ -12,6 +12,26 @@
     <email>ityaozm@gmail.com</email>
     <uri>https://github.com/guanguans</uri>
   </author>
+  <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <title type="html"><![CDATA[Pocketaigc/ai-crawler-robots-audit: MIT 开源零依赖 Python 3 CLI 审计工具，一键检测站点 robots.txt、llms.txt 与 sitemap.xml 对 GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等 10+ AI 爬虫的放行策略，并配套免登录浏览器版（maxgrowth.ai/en/research/ai-crawler-checker.html），支持 JSON 输出与 CI 集成。]]></title>
+    <published>2026-12-15T16:00:00+00:00</published>
+    <updated>2026-12-15T16:00:00+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/Pocketaigc/ai-crawler-robots-audit"/>
+    <id>https://github.com/Pocketaigc/ai-crawler-robots-audit</id>
+    <content xmlns:xhtml="http://www.w3.org/1999/xhtml" type="xhtml">
+      <xhtml:div xmlns:xhtml="http://www.w3.org/1999/xhtml"><xhtml:a href="https://github.com/Pocketaigc/ai-crawler-robots-audit" target="_blank">Pocketaigc/ai-crawler-robots-audit: MIT 开源零依赖
+Python 3 CLI 审计工具，一键检测站点 robots.txt、llms.txt 与 sitemap.xml 对
+GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等 10+ AI
+爬虫的放行策略，并配套免登录浏览器版（maxgrowth.ai/en/research/ai-crawler-checker.html），支持
+JSON 输出与 CI 集成。</xhtml:a>
+<xhtml:h3>相关链接</xhtml:h3>
+<xhtml:ul>
+<xhtml:li><xhtml:a href="https://github.com/Pocketaigc/ai-crawler-robots-audit" target="_blank">https://github.com/Pocketaigc/ai-crawler-robots-audit</xhtml:a></xhtml:li>
+<xhtml:li><xhtml:a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</xhtml:a></xhtml:li>
+</xhtml:ul>
+</xhtml:div>
+    </content>
+  </entry>
   <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <title type="html"><![CDATA[healthvietnam/healthvietnam.com: CC BY 4.0 开源的多语言循证医学健康知识库与临床计算工具集，覆盖 8 个站点语言（含简体中文 `/zh` 与英文 `/en`）及 7 个全球语种入口，提供 28 个临床专科与 961 个 A–Z 主题索引、41 个浏览器本地隐私计算器（含 WHO 亚太标准 BMI/TDEE、CKD-EPI 2021 eGFR、FIB-4、HbA1c 等）、5 个可安装的 Agent Skills（`SKILL.md`）以及零鉴权 Remote MCP 服务（`https://healthvietnam.com/mcp`）。]]></title>
     <published>2026-12-14T16:00:00+00:00</published>
