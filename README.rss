@@ -22,6 +22,18 @@
 </ul>]]></content:encoded>
     </item>
     <item>
+      <title>A7s-AI/a7s-builder: MIT 开源的 AI 产品全栈脚手架与 SaaS Starter（a7S Builder），基于 TanStack Start 与 Cloudflare Workers / D1 / R2 / Containers（仅使用官方 cf CLI，零 wrangler），支持 10 个按需物理模块与无 Docker 本地零成本预览；内置 Waffo Pancake、Dodo Payments 与 Stripe 三网关及订阅、积分包与一次性买断模式、D1 原子积分账本、8 种语言界面与可选多语公开页、Google One Tap、Turnstile 防护及对外 REST / MCP 能力，配套官网 builder.a7s.ai。</title>
+      <pubDate>Tue, 15 Dec 2026 08:00:00 +0000</pubDate>
+      <link>https://github.com/A7s-AI/a7s-builder</link>
+      <guid>https://github.com/A7s-AI/a7s-builder</guid>
+      <content:encoded><![CDATA[<a href="https://github.com/A7s-AI/a7s-builder" target="_blank">A7s-AI/a7s-builder: MIT 开源的 AI 产品全栈脚手架与 SaaS Starter（a7S Builder），基于 TanStack Start 与 Cloudflare Workers / D1 / R2 / Containers（仅使用官方 cf CLI，零 wrangler），支持 10 个按需物理模块与无 Docker 本地零成本预览；内置 Waffo Pancake、Dodo Payments 与 Stripe 三网关及订阅、积分包与一次性买断模式、D1 原子积分账本、8 种语言界面与可选多语公开页、Google One Tap、Turnstile 防护及对外 REST / MCP 能力，配套官网 builder.a7s.ai。</a>
+<h3>相关链接</h3>
+<ul>
+    <li><a href="https://github.com/A7s-AI/a7s-builder" target="_blank">https://github.com/A7s-AI/a7s-builder</a></li>
+    <li><a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
       <title>healthvietnam/healthvietnam.com: CC BY 4.0 开源的多语言循证医学健康知识库与临床计算工具集，覆盖 8 个站点语言（含简体中文 `/zh` 与英文 `/en`）及 7 个全球语种入口，提供 28 个临床专科与 961 个 A–Z 主题索引、41 个浏览器本地隐私计算器（含 WHO 亚太标准 BMI/TDEE、CKD-EPI 2021 eGFR、FIB-4、HbA1c 等）、5 个可安装的 Agent Skills（`SKILL.md`）以及零鉴权 Remote MCP 服务（`https://healthvietnam.com/mcp`）。</title>
       <pubDate>Mon, 14 Dec 2026 16:00:00 +0000</pubDate>
       <link>https://github.com/healthvietnam/healthvietnam.com</link>

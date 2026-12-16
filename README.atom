@@ -33,6 +33,27 @@ JSON 输出与 CI 集成。</xhtml:a>
     </content>
   </entry>
   <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <title type="html"><![CDATA[A7s-AI/a7s-builder: MIT 开源的 AI 产品全栈脚手架与 SaaS Starter（a7S Builder），基于 TanStack Start 与 Cloudflare Workers / D1 / R2 / Containers（仅使用官方 cf CLI，零 wrangler），支持 10 个按需物理模块与无 Docker 本地零成本预览；内置 Waffo Pancake、Dodo Payments 与 Stripe 三网关及订阅、积分包与一次性买断模式、D1 原子积分账本、8 种语言界面与可选多语公开页、Google One Tap、Turnstile 防护及对外 REST / MCP 能力，配套官网 builder.a7s.ai。]]></title>
+    <published>2026-12-15T08:00:00+00:00</published>
+    <updated>2026-12-15T08:00:00+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/A7s-AI/a7s-builder"/>
+    <id>https://github.com/A7s-AI/a7s-builder</id>
+    <content xmlns:xhtml="http://www.w3.org/1999/xhtml" type="xhtml">
+      <xhtml:div xmlns:xhtml="http://www.w3.org/1999/xhtml"><xhtml:a href="https://github.com/A7s-AI/a7s-builder" target="_blank">A7s-AI/a7s-builder: MIT 开源的 AI 产品全栈脚手架与 SaaS Starter（a7S
+Builder），基于 TanStack Start 与 Cloudflare Workers / D1 / R2 /
+Containers（仅使用官方 cf CLI，零 wrangler），支持 10 个按需物理模块与无 Docker
+本地零成本预览；内置 Waffo Pancake、Dodo Payments 与 Stripe
+三网关及订阅、积分包与一次性买断模式、D1 原子积分账本、8 种语言界面与可选多语公开页、Google One
+Tap、Turnstile 防护及对外 REST / MCP 能力，配套官网 builder.a7s.ai。</xhtml:a>
+<xhtml:h3>相关链接</xhtml:h3>
+<xhtml:ul>
+<xhtml:li><xhtml:a href="https://github.com/A7s-AI/a7s-builder" target="_blank">https://github.com/A7s-AI/a7s-builder</xhtml:a></xhtml:li>
+<xhtml:li><xhtml:a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</xhtml:a></xhtml:li>
+</xhtml:ul>
+</xhtml:div>
+    </content>
+  </entry>
+  <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <title type="html"><![CDATA[healthvietnam/healthvietnam.com: CC BY 4.0 开源的多语言循证医学健康知识库与临床计算工具集，覆盖 8 个站点语言（含简体中文 `/zh` 与英文 `/en`）及 7 个全球语种入口，提供 28 个临床专科与 961 个 A–Z 主题索引、41 个浏览器本地隐私计算器（含 WHO 亚太标准 BMI/TDEE、CKD-EPI 2021 eGFR、FIB-4、HbA1c 等）、5 个可安装的 Agent Skills（`SKILL.md`）以及零鉴权 Remote MCP 服务（`https://healthvietnam.com/mcp`）。]]></title>
     <published>2026-12-14T16:00:00+00:00</published>
     <updated>2026-12-14T16:00:00+00:00</updated>
