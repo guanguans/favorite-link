@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### December 17, 2026
+- [ztxtech/ztxexp: MIT 开源的 Python 实验编排与参数扫描库，按配置网格只补跑未成功的实验，支持 sequential / joblib / process_pool / dynamic 调度；每次 run 的配置、状态与指标保存在本地，可接 MLflow 或 Weights & Biases。](https://github.com/ztxtech/ztxexp)
+
 ### December 16, 2026
 - [Pocketaigc/ai-crawler-robots-audit: MIT 开源零依赖 Python 3 CLI 审计工具，一键检测站点 robots.txt、llms.txt 与 sitemap.xml 对 GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等 10+ AI 爬虫的放行策略，并配套免登录浏览器版（maxgrowth.ai/en/research/ai-crawler-checker.html），支持 JSON 输出与 CI 集成。](https://github.com/Pocketaigc/ai-crawler-robots-audit)
 - [A7s-AI/a7s-builder: MIT 开源的 AI 产品全栈脚手架与 SaaS Starter（a7S Builder），基于 TanStack Start 与 Cloudflare Workers / D1 / R2 / Containers（仅使用官方 cf CLI，零 wrangler），支持 10 个按需物理模块与无 Docker 本地零成本预览；内置 Waffo Pancake、Dodo Payments 与 Stripe 三网关及订阅、积分包与一次性买断模式、D1 原子积分账本、8 种语言界面与可选多语公开页、Google One Tap、Turnstile 防护及对外 REST / MCP 能力，配套官网 builder.a7s.ai。](https://github.com/A7s-AI/a7s-builder)
