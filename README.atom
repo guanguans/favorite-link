@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title type="text">❤️ 每天收集喜欢的开源项目</title>
   <subtitle type="text">❤️ 每天收集喜欢的开源项目</subtitle>
-  <updated>2026-12-15T16:00:00+00:00</updated>
+  <updated>2026-12-16T16:00:00+00:00</updated>
   <generator uri="https://getlaminas.org" version="2">Laminas_Feed_Writer</generator>
   <link rel="alternate" type="text/html" href="https://github.com/guanguans/favorite-link"/>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom"/>
@@ -12,6 +12,25 @@
     <email>ityaozm@gmail.com</email>
     <uri>https://github.com/guanguans</uri>
   </author>
+  <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <title type="html"><![CDATA[ztxtech/ztxexp: MIT 开源的 Python 实验编排与参数扫描库，按配置网格只补跑未成功的实验，支持 sequential / joblib / process_pool / dynamic 调度；每次 run 的配置、状态与指标保存在本地，可接 MLflow 或 Weights & Biases。]]></title>
+    <published>2026-12-16T16:00:00+00:00</published>
+    <updated>2026-12-16T16:00:00+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/ztxtech/ztxexp"/>
+    <id>https://github.com/ztxtech/ztxexp</id>
+    <content xmlns:xhtml="http://www.w3.org/1999/xhtml" type="xhtml">
+      <xhtml:div xmlns:xhtml="http://www.w3.org/1999/xhtml"><xhtml:a href="https://github.com/ztxtech/ztxexp" target="_blank">ztxtech/ztxexp: MIT 开源的 Python
+实验编排与参数扫描库，按配置网格只补跑未成功的实验，支持 sequential / joblib / process_pool /
+dynamic 调度；每次 run 的配置、状态与指标保存在本地，可接 MLflow 或 Weights &amp;
+Biases。</xhtml:a>
+<xhtml:h3>相关链接</xhtml:h3>
+<xhtml:ul>
+<xhtml:li><xhtml:a href="https://github.com/ztxtech/ztxexp" target="_blank">https://github.com/ztxtech/ztxexp</xhtml:a></xhtml:li>
+<xhtml:li><xhtml:a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</xhtml:a></xhtml:li>
+</xhtml:ul>
+</xhtml:div>
+    </content>
+  </entry>
   <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <title type="html"><![CDATA[Pocketaigc/ai-crawler-robots-audit: MIT 开源零依赖 Python 3 CLI 审计工具，一键检测站点 robots.txt、llms.txt 与 sitemap.xml 对 GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等 10+ AI 爬虫的放行策略，并配套免登录浏览器版（maxgrowth.ai/en/research/ai-crawler-checker.html），支持 JSON 输出与 CI 集成。]]></title>
     <published>2026-12-15T16:00:00+00:00</published>

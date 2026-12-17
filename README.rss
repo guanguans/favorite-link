@@ -3,12 +3,24 @@
   <channel>
     <title>❤️ 每天收集喜欢的开源项目</title>
     <description>❤️ 每天收集喜欢的开源项目</description>
-    <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
+    <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
     <generator>Laminas_Feed_Writer 2 (https://getlaminas.org)</generator>
     <link>https://github.com/guanguans/favorite-link</link>
     <author>ityaozm@gmail.com (guanguans)</author>
     <dc:creator>guanguans</dc:creator>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss"/>
+    <item>
+      <title>ztxtech/ztxexp: MIT 开源的 Python 实验编排与参数扫描库，按配置网格只补跑未成功的实验，支持 sequential / joblib / process_pool / dynamic 调度；每次 run 的配置、状态与指标保存在本地，可接 MLflow 或 Weights &amp; Biases。</title>
+      <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
+      <link>https://github.com/ztxtech/ztxexp</link>
+      <guid>https://github.com/ztxtech/ztxexp</guid>
+      <content:encoded><![CDATA[<a href="https://github.com/ztxtech/ztxexp" target="_blank">ztxtech/ztxexp: MIT 开源的 Python 实验编排与参数扫描库，按配置网格只补跑未成功的实验，支持 sequential / joblib / process_pool / dynamic 调度；每次 run 的配置、状态与指标保存在本地，可接 MLflow 或 Weights & Biases。</a>
+<h3>相关链接</h3>
+<ul>
+    <li><a href="https://github.com/ztxtech/ztxexp" target="_blank">https://github.com/ztxtech/ztxexp</a></li>
+    <li><a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Pocketaigc/ai-crawler-robots-audit: MIT 开源零依赖 Python 3 CLI 审计工具，一键检测站点 robots.txt、llms.txt 与 sitemap.xml 对 GPTBot、OAI-SearchBot、ClaudeBot、PerplexityBot 等 10+ AI 爬虫的放行策略，并配套免登录浏览器版（maxgrowth.ai/en/research/ai-crawler-checker.html），支持 JSON 输出与 CI 集成。</title>
       <pubDate>Tue, 15 Dec 2026 16:00:00 +0000</pubDate>
