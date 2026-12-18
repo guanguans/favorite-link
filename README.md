@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### December 18, 2026
+- [ZEVIN17/Insight-skill: 洞见，适用于 Codex 和 Claude Code 的只读 Agent Skill。结合项目里的旧决策、实验记录与近期结果，找出值得验证的盲区，并给出相关专业术语和可追查的线索。MIT 开源。](https://github.com/ZEVIN17/Insight-skill)
+
 ### December 17, 2026
 - [ztxtech/ztxexp: MIT 开源的 Python 实验编排与参数扫描库，按配置网格只补跑未成功的实验，支持 sequential / joblib / process_pool / dynamic 调度；每次 run 的配置、状态与指标保存在本地，可接 MLflow 或 Weights & Biases。](https://github.com/ztxtech/ztxexp)
 
