@@ -3,12 +3,24 @@
   <channel>
     <title>❤️ 每天收集喜欢的开源项目</title>
     <description>❤️ 每天收集喜欢的开源项目</description>
-    <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
+    <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
     <generator>Laminas_Feed_Writer 2 (https://getlaminas.org)</generator>
     <link>https://github.com/guanguans/favorite-link</link>
     <author>ityaozm@gmail.com (guanguans)</author>
     <dc:creator>guanguans</dc:creator>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss"/>
+    <item>
+      <title>ZEVIN17/Insight-skill: 洞见，适用于 Codex 和 Claude Code 的只读 Agent Skill。结合项目里的旧决策、实验记录与近期结果，找出值得验证的盲区，并给出相关专业术语和可追查的线索。MIT 开源。</title>
+      <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+      <link>https://github.com/ZEVIN17/Insight-skill</link>
+      <guid>https://github.com/ZEVIN17/Insight-skill</guid>
+      <content:encoded><![CDATA[<a href="https://github.com/ZEVIN17/Insight-skill" target="_blank">ZEVIN17/Insight-skill: 洞见，适用于 Codex 和 Claude Code 的只读 Agent Skill。结合项目里的旧决策、实验记录与近期结果，找出值得验证的盲区，并给出相关专业术语和可追查的线索。MIT 开源。</a>
+<h3>相关链接</h3>
+<ul>
+    <li><a href="https://github.com/ZEVIN17/Insight-skill" target="_blank">https://github.com/ZEVIN17/Insight-skill</a></li>
+    <li><a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>ztxtech/ztxexp: MIT 开源的 Python 实验编排与参数扫描库，按配置网格只补跑未成功的实验，支持 sequential / joblib / process_pool / dynamic 调度；每次 run 的配置、状态与指标保存在本地，可接 MLflow 或 Weights &amp; Biases。</title>
       <pubDate>Wed, 16 Dec 2026 16:00:00 +0000</pubDate>
