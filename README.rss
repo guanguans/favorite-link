@@ -3,12 +3,24 @@
   <channel>
     <title>❤️ 每天收集喜欢的开源项目</title>
     <description>❤️ 每天收集喜欢的开源项目</description>
-    <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
+    <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
     <generator>Laminas_Feed_Writer 2 (https://getlaminas.org)</generator>
     <link>https://github.com/guanguans/favorite-link</link>
     <author>ityaozm@gmail.com (guanguans)</author>
     <dc:creator>guanguans</dc:creator>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss"/>
+    <item>
+      <title>carrabre/japanese-tea-brewing-and-caffeine-data: CC BY 4.0 开源的日本绿茶冲泡参数、咖啡因、茶氨酸与品种开放数据集，提供标准 CSV/JSON 数据表、Frictionless 数据包与可打印 PDF/PNG 冲泡速查表，整合 MAFF、MEXT、USDA 与 CSPI 官方基准数据，并配套免登录浏览器计算工具集（prefecturestea.com/japanese-tea-tools）。</title>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0000</pubDate>
+      <link>https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data</link>
+      <guid>https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data</guid>
+      <content:encoded><![CDATA[<a href="https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data" target="_blank">carrabre/japanese-tea-brewing-and-caffeine-data: CC BY 4.0 开源的日本绿茶冲泡参数、咖啡因、茶氨酸与品种开放数据集，提供标准 CSV/JSON 数据表、Frictionless 数据包与可打印 PDF/PNG 冲泡速查表，整合 MAFF、MEXT、USDA 与 CSPI 官方基准数据，并配套免登录浏览器计算工具集（prefecturestea.com/japanese-tea-tools）。</a>
+<h3>相关链接</h3>
+<ul>
+    <li><a href="https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data" target="_blank">https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data</a></li>
+    <li><a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>ZEVIN17/Insight-skill: 洞见，适用于 Codex 和 Claude Code 的只读 Agent Skill。结合项目里的旧决策、实验记录与近期结果，找出值得验证的盲区，并给出相关专业术语和可追查的线索。MIT 开源。</title>
       <pubDate>Thu, 17 Dec 2026 16:00:00 +0000</pubDate>
