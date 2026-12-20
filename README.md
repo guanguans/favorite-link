@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### December 19, 2026
+- [carrabre/japanese-tea-brewing-and-caffeine-data: CC BY 4.0 开源的日本绿茶冲泡参数、咖啡因、茶氨酸与品种开放数据集，提供标准 CSV/JSON 数据表、Frictionless 数据包与可打印 PDF/PNG 冲泡速查表，整合 MAFF、MEXT、USDA 与 CSPI 官方基准数据，并配套免登录浏览器计算工具集（prefecturestea.com/japanese-tea-tools）。](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data)
+
 ### December 18, 2026
 - [ZEVIN17/Insight-skill: 洞见，适用于 Codex 和 Claude Code 的只读 Agent Skill。结合项目里的旧决策、实验记录与近期结果，找出值得验证的盲区，并给出相关专业术语和可追查的线索。MIT 开源。](https://github.com/ZEVIN17/Insight-skill)
 
