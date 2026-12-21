@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### December 22, 2026
+- [BigTiger12688/BatteryHub: 在 Windows 托盘查看蓝牙和 2.4 GHz 外设电量，支持分设备提醒和命令行 JSON 输出。](https://github.com/BigTiger12688/BatteryHub)
+
 ### December 20, 2026
 - [ylty1516/cineshot-studio: MIT 开源的 Windows 与浏览器端 Screen Studio 替代方案（CineShot Studio），基于浏览器原生 WebCodecs（VideoEncoder）与 mp4-muxer 实现 100% 本地零上传录屏剪辑与硬件加速 H.264 MP4 / GIF 导出，内置阻尼弹簧平滑自动缩放、方向性动态模糊、多轨道时间轴与 16:9/1:1/4:3/9:16 社交画幅重构，配套免登录在线工作台（jungal.live/studio/）。](https://github.com/ylty1516/cineshot-studio)
 
