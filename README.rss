@@ -3,12 +3,24 @@
   <channel>
     <title>❤️ 每天收集喜欢的开源项目</title>
     <description>❤️ 每天收集喜欢的开源项目</description>
-    <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
+    <pubDate>Wed, 23 Dec 2026 00:38:44 +0800</pubDate>
     <generator>Laminas_Feed_Writer 2 (https://getlaminas.org)</generator>
     <link>https://github.com/guanguans/favorite-link</link>
     <author>ityaozm@gmail.com (guanguans)</author>
     <dc:creator>guanguans</dc:creator>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss"/>
+    <item>
+      <title>taskade/mcp: Taskade 官方 MCP 服务器与智能体插件，仓库代码 MIT 开源，让 Claude Code、Codex、VS Code 等 MCP 客户端读写 Taskade 工作区里的项目、任务、AI 智能体和自动化。托管服务用 OAuth 登录，也可以用 npx 在本地以 stdio 运行。托管端不开源，使用时需要 Taskade 账户，所有套餐都可用，包括 Free。</title>
+      <pubDate>Wed, 23 Dec 2026 00:38:44 +0800</pubDate>
+      <link>https://github.com/taskade/mcp</link>
+      <guid>https://github.com/taskade/mcp</guid>
+      <content:encoded><![CDATA[<a href="https://github.com/taskade/mcp" target="_blank">taskade/mcp: Taskade 官方 MCP 服务器与智能体插件，仓库代码 MIT 开源，让 Claude Code、Codex、VS Code 等 MCP 客户端读写 Taskade 工作区里的项目、任务、AI 智能体和自动化。托管服务用 OAuth 登录，也可以用 npx 在本地以 stdio 运行。托管端不开源，使用时需要 Taskade 账户，所有套餐都可用，包括 Free。</a>
+<h3>相关链接</h3>
+<ul>
+    <li><a href="https://github.com/taskade/mcp" target="_blank">https://github.com/taskade/mcp</a></li>
+    <li><a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>BigTiger12688/BatteryHub: 在 Windows 托盘查看蓝牙和 2.4 GHz 外设电量，支持分设备提醒和命令行 JSON 输出。</title>
       <pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
