@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### December 23, 2026
+- [taskade/mcp: Taskade 官方 MCP 服务器与智能体插件，仓库代码 MIT 开源，让 Claude Code、Codex、VS Code 等 MCP 客户端读写 Taskade 工作区里的项目、任务、AI 智能体和自动化。托管服务用 OAuth 登录，也可以用 npx 在本地以 stdio 运行。托管端不开源，使用时需要 Taskade 账户，所有套餐都可用，包括 Free。](https://github.com/taskade/mcp)
+
 ### December 22, 2026
 - [BigTiger12688/BatteryHub: 在 Windows 托盘查看蓝牙和 2.4 GHz 外设电量，支持分设备提醒和命令行 JSON 输出。](https://github.com/BigTiger12688/BatteryHub)
 
