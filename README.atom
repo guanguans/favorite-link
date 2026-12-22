@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title type="text">❤️ 每天收集喜欢的开源项目</title>
   <subtitle type="text">❤️ 每天收集喜欢的开源项目</subtitle>
-  <updated>2026-12-19T16:00:00+00:00</updated>
+  <updated>2026-12-21T16:00:00+00:00</updated>
   <generator uri="https://getlaminas.org" version="2">Laminas_Feed_Writer</generator>
   <link rel="alternate" type="text/html" href="https://github.com/guanguans/favorite-link"/>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom"/>
@@ -12,6 +12,23 @@
     <email>ityaozm@gmail.com</email>
     <uri>https://github.com/guanguans</uri>
   </author>
+  <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <title type="html"><![CDATA[BigTiger12688/BatteryHub: 在 Windows 托盘查看蓝牙和 2.4 GHz 外设电量，支持分设备提醒和命令行 JSON 输出。]]></title>
+    <published>2026-12-21T16:00:00+00:00</published>
+    <updated>2026-12-21T16:00:00+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/BigTiger12688/BatteryHub"/>
+    <id>https://github.com/BigTiger12688/BatteryHub</id>
+    <content xmlns:xhtml="http://www.w3.org/1999/xhtml" type="xhtml">
+      <xhtml:div xmlns:xhtml="http://www.w3.org/1999/xhtml"><xhtml:a href="https://github.com/BigTiger12688/BatteryHub" target="_blank">BigTiger12688/BatteryHub: 在 Windows 托盘查看蓝牙和 2.4 GHz
+外设电量，支持分设备提醒和命令行 JSON 输出。</xhtml:a>
+<xhtml:h3>相关链接</xhtml:h3>
+<xhtml:ul>
+<xhtml:li><xhtml:a href="https://github.com/BigTiger12688/BatteryHub" target="_blank">https://github.com/BigTiger12688/BatteryHub</xhtml:a></xhtml:li>
+<xhtml:li><xhtml:a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</xhtml:a></xhtml:li>
+</xhtml:ul>
+</xhtml:div>
+    </content>
+  </entry>
   <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <title type="html"><![CDATA[ylty1516/cineshot-studio: MIT 开源的 Windows 与浏览器端 Screen Studio 替代方案（CineShot Studio），基于浏览器原生 WebCodecs（VideoEncoder）与 mp4-muxer 实现 100% 本地零上传录屏剪辑与硬件加速 H.264 MP4 / GIF 导出，内置阻尼弹簧平滑自动缩放、方向性动态模糊、多轨道时间轴与 16:9/1:1/4:3/9:16 社交画幅重构，配套免登录在线工作台（jungal.live/studio/）。]]></title>
     <published>2026-12-19T16:00:00+00:00</published>
