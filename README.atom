@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title type="text">❤️ 每天收集喜欢的开源项目</title>
   <subtitle type="text">❤️ 每天收集喜欢的开源项目</subtitle>
-  <updated>2026-12-23T00:38:44+08:00</updated>
+  <updated>2026-12-22T16:00:00+00:00</updated>
   <generator uri="https://getlaminas.org" version="2">Laminas_Feed_Writer</generator>
   <link rel="alternate" type="text/html" href="https://github.com/guanguans/favorite-link"/>
   <link rel="self" type="application/atom+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom"/>
@@ -13,9 +13,28 @@
     <uri>https://github.com/guanguans</uri>
   </author>
   <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <title type="html"><![CDATA[mirabase/mirabase: 面向 AI 智能体的开源上下文系统（Apache-2.0，TypeScript），把带版本历史的文件、全文与语义检索、长期记忆放在同一份数据上，记忆标注来源版本和原句，并可在 token 预算内返回一份带引用的上下文。Claude Code、Codex、Cursor 等通过 MCP 接入，也有 REST API、命令行和 SDK，可用 Docker 自部署，另有托管服务。]]></title>
+    <published>2026-12-22T16:00:00+00:00</published>
+    <updated>2026-12-22T16:00:00+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/mirabase/mirabase"/>
+    <id>https://github.com/mirabase/mirabase</id>
+    <content xmlns:xhtml="http://www.w3.org/1999/xhtml" type="xhtml">
+      <xhtml:div xmlns:xhtml="http://www.w3.org/1999/xhtml"><xhtml:a href="https://github.com/mirabase/mirabase" target="_blank">mirabase/mirabase: 面向 AI
+智能体的开源上下文系统（Apache-2.0，TypeScript），把带版本历史的文件、全文与语义检索、长期记忆放在同一份数据上，记忆标注来源版本和原句，并可在
+token 预算内返回一份带引用的上下文。Claude Code、Codex、Cursor 等通过 MCP 接入，也有 REST
+API、命令行和 SDK，可用 Docker 自部署，另有托管服务。</xhtml:a>
+<xhtml:h3>相关链接</xhtml:h3>
+<xhtml:ul>
+<xhtml:li><xhtml:a href="https://github.com/mirabase/mirabase" target="_blank">https://github.com/mirabase/mirabase</xhtml:a></xhtml:li>
+<xhtml:li><xhtml:a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</xhtml:a></xhtml:li>
+</xhtml:ul>
+</xhtml:div>
+    </content>
+  </entry>
+  <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <title type="html"><![CDATA[taskade/mcp: Taskade 官方 MCP 服务器与智能体插件，仓库代码 MIT 开源，让 Claude Code、Codex、VS Code 等 MCP 客户端读写 Taskade 工作区里的项目、任务、AI 智能体和自动化。托管服务用 OAuth 登录，也可以用 npx 在本地以 stdio 运行。托管端不开源，使用时需要 Taskade 账户，所有套餐都可用，包括 Free。]]></title>
-    <published>2026-12-23T00:38:44+08:00</published>
-    <updated>2026-12-23T00:38:44+08:00</updated>
+    <published>2026-12-22T08:00:00+00:00</published>
+    <updated>2026-12-22T08:00:00+00:00</updated>
     <link rel="alternate" type="text/html" href="https://github.com/taskade/mcp"/>
     <id>https://github.com/taskade/mcp</id>
     <content xmlns:xhtml="http://www.w3.org/1999/xhtml" type="xhtml">
