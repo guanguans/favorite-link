@@ -11,6 +11,7 @@
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
 ### December 23, 2026
+- [Sophon-LLC/voice-agent-benchmark-landscape: 面向语音智能体（Voice Agent）、全双工对话、打断轮转与桌面操控评测的 MIT / CC0 开源基准图谱与零依赖 Node CLI（v1.1.0），收录 16 项逐条核验的开源语音评测基准，配套 Zenodo 永久 DOI 归档、交互式筛选网页与 Google Colab 复现 Notebook。](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape)
 - [Sophon-LLC/office-pdf-local-fidelity-benchmark: 面向 PDF 黑框涂黑漏字检测与 OOXML 文档保真度的 MIT 开源基准与本地 CLI 工具，内置 25 组确定性测试样本（覆盖假涂黑隐藏文本、元数据残留与文档转换验证），配套零上传浏览器在线检测页与 Google Colab 复现 Notebook，由 Cue Office 与 Cue by Sophon 团队维护。](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark)
 - [mirabase/mirabase: 面向 AI 智能体的开源上下文系统（Apache-2.0，TypeScript），把带版本历史的文件、全文与语义检索、长期记忆放在同一份数据上，记忆标注来源版本和原句，并可在 token 预算内返回一份带引用的上下文。Claude Code、Codex、Cursor 等通过 MCP 接入，也有 REST API、命令行和 SDK，可用 Docker 自部署，另有托管服务。](https://github.com/mirabase/mirabase)
 - [taskade/mcp: Taskade 官方 MCP 服务器与智能体插件，仓库代码 MIT 开源，让 Claude Code、Codex、VS Code 等 MCP 客户端读写 Taskade 工作区里的项目、任务、AI 智能体和自动化。托管服务用 OAuth 登录，也可以用 npx 在本地以 stdio 运行。托管端不开源，使用时需要 Taskade 账户，所有套餐都可用，包括 Free。](https://github.com/taskade/mcp)
