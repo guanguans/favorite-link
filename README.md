@@ -12,6 +12,7 @@
 
 ### December 24, 2026
 - [localixai/localix-cli: 用 Rust 编写的开源编程智能体 llx（MIT），单个 3.8 MB 二进制文件，可在终端、支持 ACP 的编辑器和 CI 中使用；命令默认在操作系统沙箱中运行，可接入 DeepSeek 官方 API、OpenRouter 以及本机的 Ollama 和 LM Studio。](https://github.com/localixai/localix-cli)
+- [DavidVoitenko/proxy-workbench: 免费代理和免费 VPN 二合一，自动寻找、逐个检测，只给你能用的。开源，无需注册。](https://github.com/DavidVoitenko/proxy-workbench)
 
 ### December 23, 2026
 - [Sophon-LLC/voice-agent-benchmark-landscape: 面向语音智能体（Voice Agent）、全双工对话、打断轮转与桌面操控评测的 MIT / CC0 开源基准图谱与零依赖 Node CLI（v1.1.0），收录 16 项逐条核验的开源语音评测基准，配套 Zenodo 永久 DOI 归档、交互式筛选网页与 Google Colab 复现 Notebook。](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape)
