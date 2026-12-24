@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### December 24, 2026
+- [localixai/localix-cli: 用 Rust 编写的开源编程智能体 llx（MIT），单个 3.8 MB 二进制文件，可在终端、支持 ACP 的编辑器和 CI 中使用；命令默认在操作系统沙箱中运行，可接入 DeepSeek 官方 API、OpenRouter 以及本机的 Ollama 和 LM Studio。](https://github.com/localixai/localix-cli)
+
 ### December 23, 2026
 - [Sophon-LLC/voice-agent-benchmark-landscape: 面向语音智能体（Voice Agent）、全双工对话、打断轮转与桌面操控评测的 MIT / CC0 开源基准图谱与零依赖 Node CLI（v1.1.0），收录 16 项逐条核验的开源语音评测基准，配套 Zenodo 永久 DOI 归档、交互式筛选网页与 Google Colab 复现 Notebook。](https://github.com/Sophon-LLC/voice-agent-benchmark-landscape)
 - [Sophon-LLC/office-pdf-local-fidelity-benchmark: 面向 PDF 黑框涂黑漏字检测与 OOXML 文档保真度的 MIT 开源基准与本地 CLI 工具，内置 25 组确定性测试样本（覆盖假涂黑隐藏文本、元数据残留与文档转换验证），配套零上传浏览器在线检测页与 Google Colab 复现 Notebook，由 Cue Office 与 Cue by Sophon 团队维护。](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark)
