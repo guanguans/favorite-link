@@ -3,12 +3,24 @@
   <channel>
     <title>❤️ 每天收集喜欢的开源项目</title>
     <description>❤️ 每天收集喜欢的开源项目</description>
-    <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
+    <pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
     <generator>Laminas_Feed_Writer 2 (https://getlaminas.org)</generator>
     <link>https://github.com/guanguans/favorite-link</link>
     <author>ityaozm@gmail.com (guanguans)</author>
     <dc:creator>guanguans</dc:creator>
     <atom:link rel="self" type="application/rss+xml" href="https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss"/>
+    <item>
+      <title>localixai/localix-cli: 用 Rust 编写的开源编程智能体 llx（MIT），单个 3.8 MB 二进制文件，可在终端、支持 ACP 的编辑器和 CI 中使用；命令默认在操作系统沙箱中运行，可接入 DeepSeek 官方 API、OpenRouter 以及本机的 Ollama 和 LM Studio。</title>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+      <link>https://github.com/localixai/localix-cli</link>
+      <guid>https://github.com/localixai/localix-cli</guid>
+      <content:encoded><![CDATA[<a href="https://github.com/localixai/localix-cli" target="_blank">localixai/localix-cli: 用 Rust 编写的开源编程智能体 llx（MIT），单个 3.8 MB 二进制文件，可在终端、支持 ACP 的编辑器和 CI 中使用；命令默认在操作系统沙箱中运行，可接入 DeepSeek 官方 API、OpenRouter 以及本机的 Ollama 和 LM Studio。</a>
+<h3>相关链接</h3>
+<ul>
+    <li><a href="https://github.com/localixai/localix-cli" target="_blank">https://github.com/localixai/localix-cli</a></li>
+    <li><a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</a></li>
+</ul>]]></content:encoded>
+    </item>
     <item>
       <title>Sophon-LLC/voice-agent-benchmark-landscape: 面向语音智能体（Voice Agent）、全双工对话、打断轮转与桌面操控评测的 MIT / CC0 开源基准图谱与零依赖 Node CLI（v1.1.0），收录 16 项逐条核验的开源语音评测基准，配套 Zenodo 永久 DOI 归档、交互式筛选网页与 Google Colab 复现 Notebook。</title>
       <pubDate>Tue, 22 Dec 2026 16:00:00 +0000</pubDate>
