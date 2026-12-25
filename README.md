@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+
+### December 25, 2026 
+- [chenhg5/linker: 适用于 macOS 和 Windows 的代理友好型代理客户端，由 sing-box 提供支持。每个应用程序和每个站点的路由、JSON CLI、本地 API、MCP 支持和浏览器配置文件启动器。](https://github.com/chenhg5/linker) 
 ### December 24, 2026
 - [localixai/localix-cli: 用 Rust 编写的开源编程智能体 llx（MIT），单个 3.8 MB 二进制文件，可在终端、支持 ACP 的编辑器和 CI 中使用；命令默认在操作系统沙箱中运行，可接入 DeepSeek 官方 API、OpenRouter 以及本机的 Ollama 和 LM Studio。](https://github.com/localixai/localix-cli)
 - [DavidVoitenko/proxy-workbench: 免费代理和免费 VPN 二合一，自动寻找、逐个检测，只给你能用的。开源，无需注册。](https://github.com/DavidVoitenko/proxy-workbench)
