@@ -30,6 +30,23 @@
     </content>
   </entry>
   <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <title type="html"><![CDATA[yetone/alma: 适用于 macOS、Windows、Linux、iPhone 和 Android 平台的 herdr 人工智能代理工具包及图形用户界面客户端]]></title>
+    <published>2026-12-24T08:00:00+00:00</published>
+    <updated>2026-12-24T08:00:00+00:00</updated>
+    <link rel="alternate" type="text/html" href="https://github.com/yetone/alma"/>
+    <id>https://github.com/yetone/alma</id>
+    <content xmlns:xhtml="http://www.w3.org/1999/xhtml" type="xhtml">
+      <xhtml:div xmlns:xhtml="http://www.w3.org/1999/xhtml"><xhtml:a href="https://github.com/yetone/alma" target="_blank">yetone/alma: 适用于 macOS、Windows、Linux、iPhone 和 Android 平台的
+herdr 人工智能代理工具包及图形用户界面客户端</xhtml:a>
+<xhtml:h3>相关链接</xhtml:h3>
+<xhtml:ul>
+<xhtml:li><xhtml:a href="https://github.com/yetone/alma" target="_blank">https://github.com/yetone/alma</xhtml:a></xhtml:li>
+<xhtml:li><xhtml:a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</xhtml:a></xhtml:li>
+</xhtml:ul>
+</xhtml:div>
+    </content>
+  </entry>
+  <entry xmlns:xhtml="http://www.w3.org/1999/xhtml">
     <title type="html"><![CDATA[localixai/localix-cli: 用 Rust 编写的开源编程智能体 llx（MIT），单个 3.8 MB 二进制文件，可在终端、支持 ACP 的编辑器和 CI 中使用；命令默认在操作系统沙箱中运行，可接入 DeepSeek 官方 API、OpenRouter 以及本机的 Ollama 和 LM Studio。]]></title>
     <published>2026-12-23T16:00:00+00:00</published>
     <updated>2026-12-23T16:00:00+00:00</updated>
