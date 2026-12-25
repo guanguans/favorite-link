@@ -14,6 +14,7 @@
 - [chenhg5/linker: 适用于 macOS 和 Windows 的代理友好型代理客户端，由 sing-box 提供支持。每个应用程序和每个站点的路由、JSON CLI、本地 API、MCP 支持和浏览器配置文件启动器。](https://github.com/chenhg5/linker) 
 - [yetone/alma: 适用于 macOS、Windows、Linux、iPhone 和 Android 平台的 herdr 人工智能代理工具包及图形用户界面客户端](https://github.com/yetone/alma) 
 - [twobirdsfly/Hentai-Park: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护](https://github.com/twobirdsfly/Hentai-Park) 
+- [lingyired/status-trio: 一款原生 macOS 应用，将 Wi-Fi、电池和音量状态整合为一个紧凑且可自定义的状态图标，可显示在菜单栏、Dock 或两者中，其设计灵感源自 iPhone Duo 的组合状态栏。](https://github.com/lingyired/status-trio) 
 ### December 24, 2026
 - [localixai/localix-cli: 用 Rust 编写的开源编程智能体 llx（MIT），单个 3.8 MB 二进制文件，可在终端、支持 ACP 的编辑器和 CI 中使用；命令默认在操作系统沙箱中运行，可接入 DeepSeek 官方 API、OpenRouter 以及本机的 Ollama 和 LM Studio。](https://github.com/localixai/localix-cli)
 - [DavidVoitenko/proxy-workbench: 免费代理和免费 VPN 二合一，自动寻找、逐个检测，只给你能用的。开源，无需注册。](https://github.com/DavidVoitenko/proxy-workbench)
