@@ -46,6 +46,18 @@
 </ul>]]></content:encoded>
     </item>
     <item>
+      <title>lingyired/status-trio: 一款原生 macOS 应用，将 Wi-Fi、电池和音量状态整合为一个紧凑且可自定义的状态图标，可显示在菜单栏、Dock 或两者中，其设计灵感源自 iPhone Duo 的组合状态栏。</title>
+      <pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+      <link>https://github.com/lingyired/status-trio</link>
+      <guid>https://github.com/lingyired/status-trio</guid>
+      <content:encoded><![CDATA[<a href="https://github.com/lingyired/status-trio" target="_blank">lingyired/status-trio: 一款原生 macOS 应用，将 Wi-Fi、电池和音量状态整合为一个紧凑且可自定义的状态图标，可显示在菜单栏、Dock 或两者中，其设计灵感源自 iPhone Duo 的组合状态栏。</a>
+<h3>相关链接</h3>
+<ul>
+    <li><a href="https://github.com/lingyired/status-trio" target="_blank">https://github.com/lingyired/status-trio</a></li>
+    <li><a href="https://github.com/guanguans/favorite-link" target="_blank">https://github.com/guanguans/favorite-link</a></li>
+</ul>]]></content:encoded>
+    </item>
+    <item>
       <title>localixai/localix-cli: 用 Rust 编写的开源编程智能体 llx（MIT），单个 3.8 MB 二进制文件，可在终端、支持 ACP 的编辑器和 CI 中使用；命令默认在操作系统沙箱中运行，可接入 DeepSeek 官方 API、OpenRouter 以及本机的 Ollama 和 LM Studio。</title>
       <pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
       <link>https://github.com/localixai/localix-cli</link>
