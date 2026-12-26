@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+### December 26, 2026
+- [boommanpro/boardify: 面向 AI Agent 的看板构建技能（Agent Skill，MIT）：说一句需求，Agent 交付经真实浏览器逐项验证、可直接接入数据的 React + ECharts 看板与大屏工程，内置 14 项交付门禁、本地化中国地图与六大场景配方。](https://github.com/boommanpro/boardify) 
+
 ### December 25, 2026 
 - [chenhg5/linker: 适用于 macOS 和 Windows 的代理友好型代理客户端，由 sing-box 提供支持。每个应用程序和每个站点的路由、JSON CLI、本地 API、MCP 支持和浏览器配置文件启动器。](https://github.com/chenhg5/linker) 
 - [yetone/alma: 适用于 macOS、Windows、Linux、iPhone 和 Android 平台的 herdr 人工智能代理工具包及图形用户界面客户端](https://github.com/yetone/alma) 
