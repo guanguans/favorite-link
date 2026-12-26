@@ -11,7 +11,7 @@
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
 ### December 26, 2026
-- [boommanpro/boardify: 面向 AI Agent 的看板构建技能（Agent Skill，MIT）：说一句需求，Agent 交付经真实浏览器逐项验证、可直接接入数据的 React + ECharts 看板与大屏工程，内置 14 项交付门禁、本地化中国地图与六大场景配方。](https://github.com/boommanpro/boardify) 
+- [boommanpro/boardify: 面向 AI Agent 的看板构建技能（Agent Skill，MIT）。直接让 AI 写看板最常见的翻车是构建通过却白屏、图表空白、地图 404，而 Agent 汇报“已完成”；boardify 让 Agent 在说完成之前必须在真实浏览器里通过 14 项交付门禁，交付时附带如实的验收记录（通过 / 失败 / 受阻），中国地图本地化、零外网依赖。](https://github.com/boommanpro/boardify) 
 
 ### December 25, 2026 
 - [chenhg5/linker: 适用于 macOS 和 Windows 的代理友好型代理客户端，由 sing-box 提供支持。每个应用程序和每个站点的路由、JSON CLI、本地 API、MCP 支持和浏览器配置文件启动器。](https://github.com/chenhg5/linker) 
