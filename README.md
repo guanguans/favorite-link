@@ -12,8 +12,6 @@
 
 ### December 27, 2026
 - [abdumutalipabay0/itwalks: 可以自己 3D 打印的机器狗（MIT），用十二个常见舵机（MG996R、DS3225 或 DS3235）和一块 ESP32。打印件、采购清单、图文装配指南和程序都齐全；整只狗是一个参数化 Python 文件，对编程智能体说一句“腿再长一点”，零件、清单和在 MuJoCo 仿真里搜索的步态就会一起更新。](https://github.com/abdumutalipabay0/itwalks)
-
-### December 27, 2026 
 - [thisnick/agent-wechat: 开源微信客户端](https://github.com/thisnick/agent-wechat) 
 - [WindySha/iOSStore: 从 Android 上的 App Store 搜索、浏览和下载 iOS 应用程序，通过 FairPlay 授权离线解密，然后一键安装到 iDroid。](https://github.com/WindySha/iOSStore) 
 - [samyak2403/RepoStore: RepoStore 是一个由 GitHub 提供支持的 Android 应用商店，它可以发现发布真正可安装 APK 的存储库，并让您从一个位置安装、跟踪和更新它们。](https://github.com/samyak2403/RepoStore) 
