@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+
+### December 27, 2026 
+- [thisnick/agent-wechat: 开源微信客户端](https://github.com/thisnick/agent-wechat) 
 ### December 26, 2026
 - [Renanuya/buymeatokens-oss: 开源项目维护者用的支持页面和实时 README 徽章（AGPL-3.0），让使用者帮忙分担 AI 编程工具的费用；款项直接进维护者自己的 PayPal 或 Stripe，平台抽成 0%（支付手续费照常）。网站为英文，中国大陆账户收款受限。](https://github.com/Renanuya/buymeatokens-oss)
 - [boommanpro/boardify: 面向 AI Agent 的看板构建技能（Agent Skill，MIT）。直接让 AI 写看板最常见的翻车是构建通过却白屏、图表空白、地图 404，而 Agent 汇报“已完成”；boardify 让 Agent 在说完成之前必须在真实浏览器里通过 14 项交付门禁，交付时附带如实的验收记录（通过 / 失败 / 受阻），中国地图本地化、零外网依赖。](https://github.com/boommanpro/boardify) 
