@@ -10,6 +10,9 @@
 | [README.rss](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.rss)   | [README.rss](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.rss)   |
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
+
+### December 28, 2026 
+- [madewithlove/license-checker-php: 用于验证 Composer 依赖项中使用的许可证的 CLI 工具](https://github.com/madewithlove/license-checker-php) 
 ### December 27, 2026
 - [wangdada8208/finhot-mcp: 免费、免注册、只读的中英双语财经热榜与事件情报 MCP/API 服务文档与参考实现（MIT，托管后端闭源），覆盖中国与全球财经一手信源，支持 7 个只读远程 Streamable HTTP MCP 工具、REST API v1（OpenAPI 3.1）、RSS 与 llms.txt，AI 聚类与摘要均保留原始新闻链接供核验。](https://github.com/wangdada8208/finhot-mcp)
 - [abdumutalipabay0/itwalks: 可以自己 3D 打印的机器狗（MIT），用十二个常见舵机（MG996R、DS3225 或 DS3235）和一块 ESP32。打印件、采购清单、图文装配指南和程序都齐全；整只狗是一个参数化 Python 文件，对编程智能体说一句“腿再长一点”，零件、清单和在 MuJoCo 仿真里搜索的步态就会一起更新。](https://github.com/abdumutalipabay0/itwalks)
