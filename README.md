@@ -11,6 +11,9 @@
 | [README.atom](https://raw.githubusercontent.com/guanguans/favorite-link/master/README.atom) | [README.atom](https://gitlab.com/yzmguanguan/favorite-link/-/raw/master/README.atom) |
 
 
+
+### December 29, 2026 
+- [sw33tLie/macshot: 功能丰富的原生 macOS 屏幕截图和录制工具：注释、自动编辑 PII、录制 GIF、OCR + 翻译、滚动捕获、美化等。](https://github.com/sw33tLie/macshot) 
 ### December 28, 2026 
 - [madewithlove/license-checker-php: 用于验证 Composer 依赖项中使用的许可证的 CLI 工具](https://github.com/madewithlove/license-checker-php) 
 - [kkm6744/git-by-rail: 把 GitHub 贡献图画成穿过山谷的像素列车。每节车厢代表一周，每扇窗代表一天，车过桥时下方日历同步标出那一周。可以导出一张独立播放的 SVG 放进 README。](https://github.com/kkm6744/git-by-rail)
