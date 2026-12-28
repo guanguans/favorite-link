@@ -13,6 +13,7 @@
 
 
 ### December 29, 2026 
+- [NeuralNomadsAI/CodeNomad: 开源跨平台 OpenCode V2 原生工作区（v2.1.2，MIT），基于 Rust 构建（零 Electron），支持多项目并行会话、多代理 Missions、Git worktrees 与 Android/iOS HTTPS 加密远程控制。](https://github.com/NeuralNomadsAI/CodeNomad)
 - [sw33tLie/macshot: 功能丰富的原生 macOS 屏幕截图和录制工具：注释、自动编辑 PII、录制 GIF、OCR + 翻译、滚动捕获、美化等。](https://github.com/sw33tLie/macshot) 
 - [zheznanohana/nekodrop: 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。](https://github.com/zheznanohana/nekodrop) 
 - [zheznanohana/nekodrop: 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。](https://github.com/zheznanohana/nekodrop) 
