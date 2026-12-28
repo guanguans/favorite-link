@@ -17,6 +17,7 @@
 - [zheznanohana/nekodrop: 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。](https://github.com/zheznanohana/nekodrop) 
 - [zheznanohana/nekodrop: 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。](https://github.com/zheznanohana/nekodrop) 
 - [zheznanohana/nekodrop: 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。](https://github.com/zheznanohana/nekodrop) 
+- [guanguans/favorite-link: ❤️ 每天收集喜欢的开源项目。](https://github.com/guanguans/favorite-link) 
 ### December 28, 2026 
 - [madewithlove/license-checker-php: 用于验证 Composer 依赖项中使用的许可证的 CLI 工具](https://github.com/madewithlove/license-checker-php) 
 - [kkm6744/git-by-rail: 把 GitHub 贡献图画成穿过山谷的像素列车。每节车厢代表一周，每扇窗代表一天，车过桥时下方日历同步标出那一周。可以导出一张独立播放的 SVG 放进 README。](https://github.com/kkm6744/git-by-rail)
