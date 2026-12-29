@@ -15,11 +15,6 @@
 ### December 29, 2026 
 - [NeuralNomadsAI/CodeNomad: 开源跨平台 OpenCode V2 原生工作区（v2.1.2，MIT），基于 Rust 构建（零 Electron），支持多项目并行会话、多代理 Missions、Git worktrees 与 Android/iOS HTTPS 加密远程控制。](https://github.com/NeuralNomadsAI/CodeNomad)
 - [sw33tLie/macshot: 功能丰富的原生 macOS 屏幕截图和录制工具：注释、自动编辑 PII、录制 GIF、OCR + 翻译、滚动捕获、美化等。](https://github.com/sw33tLie/macshot) 
-- [zheznanohana/nekodrop: 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。](https://github.com/zheznanohana/nekodrop) 
-- [zheznanohana/nekodrop: 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。](https://github.com/zheznanohana/nekodrop) 
-- [zheznanohana/nekodrop: 一块网卡，两个世界，永不掉线 — 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop，Wi-Fi 照常上网，无需外接网卡、虚拟机或 Mac。](https://github.com/zheznanohana/nekodrop) 
-- [guanguans/favorite-link: ❤️ 每天收集喜欢的开源项目。](https://github.com/guanguans/favorite-link) 
-- [guanguans/favorite-link: ❤️ 每天收集喜欢的开源项目。](https://github.com/guanguans/favorite-link) 
 ### December 28, 2026 
 - [madewithlove/license-checker-php: 用于验证 Composer 依赖项中使用的许可证的 CLI 工具](https://github.com/madewithlove/license-checker-php) 
 - [kkm6744/git-by-rail: 把 GitHub 贡献图画成穿过山谷的像素列车。每节车厢代表一周，每扇窗代表一天，车过桥时下方日历同步标出那一周。可以导出一张独立播放的 SVG 放进 README。](https://github.com/kkm6744/git-by-rail)
