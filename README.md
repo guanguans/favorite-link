@@ -17,6 +17,7 @@
 - [ccpopy/hosts-manager-extension: 一个用于管理 hosts 映射的 Chrome 扩展，支持分组功能。](https://github.com/ccpopy/hosts-manager-extension) 
 - [11273/QzonePhoto: 🚀 企鹅相册 - QQ空间相册照片图片视频一键下载、上传、动态离线、群相册、群动态、说说、日志、留言板、动态归档工具 | 原图 | 原画 ✨ 简单3步完成下载，快捷登录、扫码登录，支持批量下载、批量上传、断点续传、智能分类、隐私保护模式 | 使用官方API，安全可靠 | 支持 Windows/macOS/Linux | 开源免费](https://github.com/11273/QzonePhoto) 
 - [yzddmr6/ErhaiStatus: macOS 菜单栏状态应用程序：CPU、内存、网络、电源和快速控制，可通过设备配置文件扩展](https://github.com/yzddmr6/ErhaiStatus) 
+- [yzddmr6/onepluspad-2pro-macos: 在安卓平板上原生运行 macOS ](https://github.com/yzddmr6/onepluspad-2pro-macos) 
 ### December 29, 2026 
 - [gnawbit/tabretake: 将 Web 操作录成可编辑的 JSON，界面更新后重放步骤，在本地生成 README 动图和竖屏演示视频。](https://github.com/gnawbit/tabretake)
 - [Moresyl/AstraDesk: 在独立的 Windows 子会话中运行应用，供 AI 通过 MCP 读取窗口、操作控件，用户可随时接管键鼠。](https://github.com/Moresyl/AstraDesk)
