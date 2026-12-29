@@ -12,6 +12,9 @@
 
 
 
+
+### December 30, 2026 
+- [ccpopy/hosts-manager-extension: 一个用于管理 hosts 映射的 Chrome 扩展，支持分组功能。](https://github.com/ccpopy/hosts-manager-extension) 
 ### December 29, 2026 
 - [Moresyl/AstraDesk: 在独立的 Windows 子会话中运行应用，供 AI 通过 MCP 读取窗口、操作控件，用户可随时接管键鼠。](https://github.com/Moresyl/AstraDesk)
 - [WikG1018/FreeSeekApp: FreeSeek 畅聊，MIT 开源的 Android、Windows 和网页 AI 聊天客户端，导入 DeepSeek 旧聊天后用自己的 API Key 接着聊，支持多角色配音、记忆、手机 Agent 和本地备份；软件免费，模型及语音调用按所选服务商规则计费。](https://github.com/WikG1018/FreeSeekApp)
