@@ -16,6 +16,7 @@
 ### December 30, 2026 
 - [ccpopy/hosts-manager-extension: 一个用于管理 hosts 映射的 Chrome 扩展，支持分组功能。](https://github.com/ccpopy/hosts-manager-extension) 
 ### December 29, 2026 
+- [gnawbit/tabretake: 将 Web 操作录成可编辑的 JSON，界面更新后重放步骤，在本地生成 README 动图和竖屏演示视频。](https://github.com/gnawbit/tabretake)
 - [Moresyl/AstraDesk: 在独立的 Windows 子会话中运行应用，供 AI 通过 MCP 读取窗口、操作控件，用户可随时接管键鼠。](https://github.com/Moresyl/AstraDesk)
 - [WikG1018/FreeSeekApp: FreeSeek 畅聊，MIT 开源的 Android、Windows 和网页 AI 聊天客户端，导入 DeepSeek 旧聊天后用自己的 API Key 接着聊，支持多角色配音、记忆、手机 Agent 和本地备份；软件免费，模型及语音调用按所选服务商规则计费。](https://github.com/WikG1018/FreeSeekApp)
 - [NeuralNomadsAI/CodeNomad: 开源跨平台 OpenCode V2 原生工作区（v2.1.2，MIT），基于 Rust 构建（零 Electron），支持多项目并行会话、多代理 Missions、Git worktrees 与 Android/iOS HTTPS 加密远程控制。](https://github.com/NeuralNomadsAI/CodeNomad)
