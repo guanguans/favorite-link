@@ -13,6 +13,7 @@
 
 
 ### December 29, 2026 
+- [WikG1018/FreeSeekApp: FreeSeek 畅聊，MIT 开源的 Android、Windows 和网页 AI 聊天客户端，导入 DeepSeek 旧聊天后用自己的 API Key 接着聊，支持多角色配音、记忆、手机 Agent 和本地备份；软件免费，模型及语音调用按所选服务商规则计费。](https://github.com/WikG1018/FreeSeekApp)
 - [NeuralNomadsAI/CodeNomad: 开源跨平台 OpenCode V2 原生工作区（v2.1.2，MIT），基于 Rust 构建（零 Electron），支持多项目并行会话、多代理 Missions、Git worktrees 与 Android/iOS HTTPS 加密远程控制。](https://github.com/NeuralNomadsAI/CodeNomad)
 - [sw33tLie/macshot: 功能丰富的原生 macOS 屏幕截图和录制工具：注释、自动编辑 PII、录制 GIF、OCR + 翻译、滚动捕获、美化等。](https://github.com/sw33tLie/macshot) 
 ### December 28, 2026 
