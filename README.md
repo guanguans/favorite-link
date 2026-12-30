@@ -19,6 +19,7 @@
 - [yzddmr6/ErhaiStatus: macOS 菜单栏状态应用程序：CPU、内存、网络、电源和快速控制，可通过设备配置文件扩展](https://github.com/yzddmr6/ErhaiStatus) 
 - [yzddmr6/onepluspad-2pro-macos: 在安卓平板上原生运行 macOS ](https://github.com/yzddmr6/onepluspad-2pro-macos) 
 - [hlmd/postman-chinese-injector: Postman 桌面端 / 网页版非官方汉化：简体中文 · 繁體中文。跨平台 CLI（npm / Scoop / Homebrew）+ Chrome / Edge 扩展。](https://github.com/hlmd/postman-chinese-injector) 
+- [UnboundTechCo/defyxVPN: 使用 Flutter 构建的现代、安全的 VPN 应用程序，提供互联网自由和隐私保护。](https://github.com/UnboundTechCo/defyxVPN) 
 ### December 29, 2026 
 - [gnawbit/tabretake: 将 Web 操作录成可编辑的 JSON，界面更新后重放步骤，在本地生成 README 动图和竖屏演示视频。](https://github.com/gnawbit/tabretake)
 - [Moresyl/AstraDesk: 在独立的 Windows 子会话中运行应用，供 AI 通过 MCP 读取窗口、操作控件，用户可随时接管键鼠。](https://github.com/Moresyl/AstraDesk)
