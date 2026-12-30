@@ -14,6 +14,7 @@
 
 
 ### December 30, 2026 
+- [Quorum-Proof/quorumproof-verify: MIT 开源的离线校验命令行工具（Python 3.10+），可批量找出 .NET 银行家舍入与 SQL Server ROUND 的计算差异，并校验 MANIFEST.sha256 文件清单（可选 Ed25519 签名）；自带本地 stdio MCP 服务，另提供免费、免注册的只读远程 MCP。](https://github.com/Quorum-Proof/quorumproof-verify)
 - [ccpopy/hosts-manager-extension: 一个用于管理 hosts 映射的 Chrome 扩展，支持分组功能。](https://github.com/ccpopy/hosts-manager-extension) 
 - [11273/QzonePhoto: 🚀 企鹅相册 - QQ空间相册照片图片视频一键下载、上传、动态离线、群相册、群动态、说说、日志、留言板、动态归档工具 | 原图 | 原画 ✨ 简单3步完成下载，快捷登录、扫码登录，支持批量下载、批量上传、断点续传、智能分类、隐私保护模式 | 使用官方API，安全可靠 | 支持 Windows/macOS/Linux | 开源免费](https://github.com/11273/QzonePhoto) 
 - [yzddmr6/ErhaiStatus: macOS 菜单栏状态应用程序：CPU、内存、网络、电源和快速控制，可通过设备配置文件扩展](https://github.com/yzddmr6/ErhaiStatus) 
