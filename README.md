@@ -15,6 +15,7 @@
 
 
 ### December 31, 2026 
+- [LogBrewCo/cli: MIT 开源的 Rust 命令行工具，帮助开发者和 AI 编程助手在终端安装 SDK、排查线上错误、日志、分布式追踪、指标和产品分析，并快速接入托管式 MCP 服务，提供慷慨免费套餐且无需信用卡。](https://github.com/LogBrewCo/cli)
 - [rclone/rclone-ui: rclone 和 S3 的跨平台图形用户界面。](https://github.com/rclone/rclone-ui) 
 - [l930203811/ZenFile: 一款现代化、精美、丰富的安卓文件管理器 。 ](https://github.com/l930203811/ZenFile) 
 - [OpenListTeam/OpenList-Mobile: OpenList-Mobile 是一个基于 OpenList 的移动端文件服务器应用，使用 Flutter 框架开发。支持局域网文件共享、远程访问和在线管理。](https://github.com/OpenListTeam/OpenList-Mobile) 
