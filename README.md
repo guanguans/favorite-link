@@ -17,6 +17,7 @@
 ### December 31, 2026 
 - [rclone/rclone-ui: rclone 和 S3 的跨平台图形用户界面。](https://github.com/rclone/rclone-ui) 
 - [l930203811/ZenFile: 一款现代化、精美、丰富的安卓文件管理器 。 ](https://github.com/l930203811/ZenFile) 
+- [OpenListTeam/OpenList-Mobile: OpenList-Mobile 是一个基于 OpenList 的移动端文件服务器应用，使用 Flutter 框架开发。支持局域网文件共享、远程访问和在线管理。](https://github.com/OpenListTeam/OpenList-Mobile) 
 ### December 30, 2026 
 - [Quorum-Proof/quorumproof-verify: MIT 开源的离线校验命令行工具（Python 3.10+），可批量找出 .NET 银行家舍入与 SQL Server ROUND 的计算差异，并校验 MANIFEST.sha256 文件清单（可选 Ed25519 签名）；自带本地 stdio MCP 服务，另提供免费、免注册的只读远程 MCP。](https://github.com/Quorum-Proof/quorumproof-verify)
 - [ccpopy/hosts-manager-extension: 一个用于管理 hosts 映射的 Chrome 扩展，支持分组功能。](https://github.com/ccpopy/hosts-manager-extension) 
