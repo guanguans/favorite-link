@@ -17,6 +17,7 @@
 
 ### January 1, 2027 
 - [jiayuxuan123/YunGet: 云取 YunGet：网盘分享解析与高速下载 Android 应用。支持夸克/UC/迅雷/百度/123/139/115/光鸭/蓝奏等平台，下载由 TurboDL 引擎承担。AGPL-3.0。](https://github.com/jiayuxuan123/yunget) 
+- [kinglongxxx/feedlatch: 本地核对供应商 CSV 的 JavaScript 工具。保留长货号和前导零，找出调价、库存清零和缺失货号，附可运行的示例。](https://github.com/kinglongxxx/feedlatch)
 ### December 31, 2026 
 - [LogBrewCo/cli: MIT 开源的 Rust 命令行工具，帮助开发者和 AI 编程助手在终端安装 SDK、排查线上错误、日志、分布式追踪、指标和产品分析，并快速接入托管式 MCP 服务，提供慷慨免费套餐且无需信用卡。](https://github.com/LogBrewCo/cli)
 - [rclone/rclone-ui: rclone 和 S3 的跨平台图形用户界面。](https://github.com/rclone/rclone-ui) 
