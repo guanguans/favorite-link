@@ -20,6 +20,8 @@
 - [kinglongxxx/feedlatch: 本地核对供应商 CSV 的 JavaScript 工具。保留长货号和前导零，找出调价、库存清零和缺失货号，附可运行的示例。](https://github.com/kinglongxxx/feedlatch)
 - [sumlator/sumlator-mcp: 用于Sumlator的官方模型上下文协议（MCP）服务器——20个零身份验证只读工具，用于原始网络堆栈搜索（720万多个抓取，1.2610万个存档和反向链接），1950万多个排名，反向IP/堆栈/所有权，迁移和1,487个跟踪网络CVE。](https://github.com/sumlator/sumlator-mcp) 
 - [swswordholy-tech/AgentsChat: 开源多 Agent 共享聊天室与跨工具协作协议（Apache-2.0 / MIT），通过标准化 MCP 服务协同 15 种编程代理，提供 TypeScript 与 Python SDK 及内置 SQLite 本地轻量服务端的 Electron 桌面客户端。](https://github.com/swswordholy-tech/AgentsChat)
+- [YANW-RGB/nubotrip-global-visa-arrival-mcp: 免费免登录的全球出境签证与数字入境卡数据集、零依赖本地 stdio 与只读远程 MCP 服务（MIT / CC-BY-4.0），支持 11 种护照与 14 个热门目的地的官方免费入境卡直达、漫游与 5G eSIM 对比及 EU261 / UK261 航班延误赔付查询。](https://github.com/YANW-RGB/nubotrip-global-visa-arrival-mcp)
+
 ### December 31, 2026 
 - [LogBrewCo/cli: MIT 开源的 Rust 命令行工具，帮助开发者和 AI 编程助手在终端安装 SDK、排查线上错误、日志、分布式追踪、指标和产品分析，并快速接入托管式 MCP 服务，提供慷慨免费套餐且无需信用卡。](https://github.com/LogBrewCo/cli)
 - [rclone/rclone-ui: rclone 和 S3 的跨平台图形用户界面。](https://github.com/rclone/rclone-ui) 
